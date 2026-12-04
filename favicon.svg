@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="dizzjs: three inputs merge into one decision"><title>dizzjs</title>
-<rect width="240" height="240" rx="52" fill="#0F1B2D"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="38 32 176 176" width="176" height="176" role="img" aria-label="dizzjs: three inputs merge into one decision"><title>dizzjs</title>
 <path d="M58 68 C102 68 108 120 140 120 M58 120 L140 120 M58 172 C102 172 108 120 140 120 L160 120" fill="none" stroke="#2EC4B6" stroke-width="16" stroke-linecap="round"/>
 <circle cx="58" cy="68" r="17" fill="#2EC4B6"/><circle cx="58" cy="120" r="17" fill="#2EC4B6"/><circle cx="58" cy="172" r="17" fill="#2EC4B6"/>
-<circle cx="182" cy="120" r="30" fill="#F5B83D"/>
+<circle cx="182" cy="120" r="25" fill="#4A5568" stroke="#2EC4B6" stroke-width="10"/>
 </svg>
