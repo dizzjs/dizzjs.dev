@@ -158,16 +158,14 @@
           <h2>Small, readable, testable.</h2>
           <p class="sub">A rule declares the facts it needs and how it derives its value. If a fact is missing, the rule waits, and dizzjs turns the gap into a question instead of a guess.</p>
         </div>
-<pre class="demo"><span class="c">// src/generator/Bmi.json</span>
-{
-  <span class="k">"requires"</span>: [<span class="s">"Height"</span>, <span class="s">"Weight"</span>],
-  <span class="k">"expression"</span>: <span class="s">"round(value('Weight') / (value('Height') / 100) ** 2, 2)"</span>
-}
+<pre class="demo"><span class="c">// input: height and weight are known</span>
+{ <span class="k">"BodyHeight"</span>: <span class="g">180</span>, <span class="k">"BodyWeight"</span>: <span class="g">82</span> }
 
-<span class="c">// evaluation without Height</span>
+<span class="c">// output: BMI known. BMI Rating needs age and gender</span>
+<span class="c">// the numbers show how important each question is (0 to 1)</span>
 {
-  <span class="k">"findings"</span>:  { },
-  <span class="k">"questions"</span>: { <span class="t">"Height"</span>: <span class="g">1.0</span> }
+  <span class="k">"findings"</span>:  { <span class="t">"Bmi"</span>: { <span class="k">"value"</span>: <span class="g">25.3</span>, <span class="k">"cf"</span>: <span class="g">1</span> } },
+  <span class="k">"questions"</span>: { <span class="t">"BirthDate"</span>: <span class="g">1.0</span>, <span class="t">"Gender"</span>: <span class="g">0.5</span> }
 }</pre>
       </div>
     </section>
