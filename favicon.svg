@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="38 32 176 176" width="176" height="176" role="img" aria-label="Merge: three inputs lead to an open point, ready for the next question"><title>Merge: three inputs lead to an open point, ready for the next question</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="38 32 176 176" width="176" height="176" role="img" aria-label="Merge: three inputs lead to one decision"><title>Merge: three inputs lead to one decision</title>
 <path d="M58 68 C102 68 108 120 140 120 M58 120 L140 120 M58 172 C102 172 108 120 140 120 L150 120" fill="none" stroke="#2EC4B6" stroke-width="16" stroke-linecap="round"/>
 <circle cx="58" cy="68" r="17" fill="#2EC4B6"/><circle cx="58" cy="120" r="17" fill="#2EC4B6"/><circle cx="58" cy="172" r="17" fill="#2EC4B6"/>
-<circle cx="178" cy="120" r="21" fill="none" stroke="#2EC4B6" stroke-width="10"/>
+<circle cx="178" cy="120" r="26" fill="#F5B83D"/>
 </svg>
