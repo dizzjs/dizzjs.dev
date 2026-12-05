@@ -119,12 +119,12 @@
         <div class="card">
           <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2EC4B6" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M11 8v3l2 2"/><path d="M20 20l-3.5-3.5"/></svg></div>
           <h3>Asks the next best question</h3>
-          <p>Missing data is normal, not an error. dizzjs returns every finding it can already derive and names the facts that would still change a decision.</p>
+          <p>Missing data is normal, not an error. dizzjs returns every finding it can already derive and asks for the facts that would still change a decision.</p>
         </div>
         <div class="card">
           <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2EC4B6" stroke-width="2"><circle cx="5" cy="6" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="12" r="2.6"/><path d="M7 7l9.5 4M7 17l9.5-4"/></svg></div>
-          <h3>One value, one rule</h3>
-          <p>Every value has exactly one rule and every result exactly one derivation. No conflict resolution, no hidden order effects. The trace is the explanation.</p>
+          <h3>Same input, same result</h3>
+          <p>Every result has exactly one way to be derived. There is no conflict resolution and no hidden rule order, so the same model and input always give the same result. The trace shows how it was reached.</p>
         </div>
         <div class="card">
           <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2EC4B6" stroke-width="2"><path d="M12 3l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L4.8 8.3l5-.7z"/></svg></div>
@@ -134,7 +134,7 @@
         <div class="card">
           <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2EC4B6" stroke-width="2"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
           <h3>Stateless and private</h3>
-          <p>Each evaluation depends only on the model and its input. It scales horizontally, runs in the browser and works with anonymized data.</p>
+          <p>Each evaluation depends only on the model and its input. It scales horizontally on servers and can also run in the browser for maximum data privacy.</p>
         </div>
       </div>
     </section>
@@ -144,10 +144,10 @@
       <h2>From guideline to verified model.</h2>
       <p class="sub">A dizzjs model is a graph of typed information units and the rules that derive them. Each rule can cite its source, each rule has its tests, and every evaluation leaves a complete trace.</p>
       <div class="flow">
-        <div class="step"><div class="n">01</div><h3>Model</h3><p>Describe knowledge as elements and rules, with references to the guideline they implement.</p></div>
-        <div class="step"><div class="n">02</div><h3>Draft with AI</h3><p>Let AI propose rules and tests as JSON files that the schemas describe.</p></div>
-        <div class="step"><div class="n">03</div><h3>Verify</h3><p>The build checks structure, references and tests. Experts review and approve.</p></div>
-        <div class="step"><div class="n">04</div><h3>Evaluate</h3><p>The engine derives findings, asks for missing facts and explains every result.</p></div>
+        <div class="step"><div class="n">01</div><h3>Analyze</h3><p>Take a guideline and let AI find the facts, thresholds and decisions it contains, each with its source.</p></div>
+        <div class="step"><div class="n">02</div><h3>Design</h3><p>AI turns them into elements, rules and test cases, as JSON files that the schemas describe.</p></div>
+        <div class="step"><div class="n">03</div><h3>Verify</h3><p>The build checks structure, references and tests. Experts review the rules and approve the test cases.</p></div>
+        <div class="step"><div class="n">04</div><h3>Run</h3><p>The engine derives and explains findings, and asks for missing facts. AI may assist, but every finding comes from the engine.</p></div>
       </div>
     </section>
 
